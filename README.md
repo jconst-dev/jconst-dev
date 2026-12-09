@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alex-constantino-91106926b/">
+  <a href="www.linkedin.com/in/alex-junio-constantino-91106926b">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:alexconstantino2909@gmail.com">
