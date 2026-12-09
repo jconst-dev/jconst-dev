@@ -236,7 +236,7 @@ Ciência da Computação
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alex_Constantino-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/alex-junio-constantino-91106926b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alex_Constantino-0A66C2?style=flat-square&logo=linkedin)](www.linkedin.com/in/alex-junio-constantino-91106926b)
 
 [![Email](https://img.shields.io/badge/Email-alexconstantino2909%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:alexconstantino2909@gmail.com)
 
