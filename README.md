@@ -185,40 +185,41 @@ Plataforma voltada à gestão e ao acompanhamento do transporte universitário, 
 
 ---
 
+
 ## GitHub Analytics
 
 <div align="center">
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=jconst-dev&show_icons=true&include_all_commits=true&hide_rank=true&theme=github_dark&hide_border=true&custom_title=GitHub%20Statistics"
-    alt="GitHub Statistics"
-  />
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jconst-dev&layout=compact&langs_count=8&theme=github_dark&hide_border=true&custom_title=Programming%20Languages"
-    alt="Programming Languages"
-  />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jconst-dev&theme=github_dark" alt="Profile Details"/>
 </div>
 
 <div align="center">
-  <img
-    width="70%"
-    src="https://streak-stats.demolab.com?user=jconst-dev&theme=github-dark-blue&hide_border=true"
-    alt="Contribution Streak"
-  />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jconst-dev&theme=github_dark" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jconst-dev&theme=github_dark&utcOffset=-3" alt="Productive Time"/>
+</div>
+
+<div align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jconst-dev&theme=github_dark" alt="Repositories per Language"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jconst-dev&theme=github_dark" alt="Commits per Language"/>
+</div>
+
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=jconst-dev&theme=github-dark-blue&hide_border=true" alt="Contribution Streak"/>
 </div>
 
 ---
 
 ## Contribution Activity
 
-<div align="center">
+
+## Contribution Activity
+
+<p align="center">
   <img
     width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=jconst-dev&bg_color=0d1117&color=8b949e&line=58a6ff&point=c9d1d9&area=true&hide_border=true&custom_title=Contribution%20Activity"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jconst-dev&theme=github_dark"
     alt="Contribution Activity"
   />
-</div>
+</p>
 
 ---
 
